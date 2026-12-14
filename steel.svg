@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 840" preserveAspectRatio="none">
+<defs>
+ <filter id="brushed" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency=".7 .018" numOctaves="3" seed="12"/>
+  <feColorMatrix type="saturate" values="0"/>
+ </filter>
+ <linearGradient id="titanium"><stop stop-color="#4f4942"/><stop offset=".04" stop-color="#8f8577"/><stop offset=".2" stop-color="#a1978b"/><stop offset=".46" stop-color="#d8cfc1"/><stop offset=".61" stop-color="#b1a99e"/><stop offset=".9" stop-color="#a69e92"/><stop offset=".97" stop-color="#837b6e"/><stop offset="1" stop-color="#d1c7bb"/></linearGradient>
+ <linearGradient id="lights" x1="0" x2="0.13" y1="0" y2="1">
+ <stop stop-color="#332d29" stop-opacity=".9"/><stop offset=".085" stop-color="#fff5db" stop-opacity=".48"/><stop offset=".117" stop-color="#ffefd0" stop-opacity=".9"/>
+ <stop offset=".14" stop-color="#eee0bf" stop-opacity=".5"/><stop offset=".23" stop-color="#4e4340" stop-opacity=".4"/><stop offset=".37" stop-color="#fff4e1" stop-opacity=".04"/><stop offset=".48" stop-color="#b19b7e" stop-opacity=".2"/><stop offset=".68" stop-color="#392c23" stop-opacity=".62"/><stop offset=".73" stop-color="#e7d4be" stop-opacity=".1"/><stop offset=".79" stop-color="#534c41" stop-opacity=".28"/><stop offset="1" stop-color="#241f1b" stop-opacity=".72"/>
+ </linearGradient>
+</defs>
+<path fill="url(#titanium)" d="M0 0h460v840H0z"/><path fill="url(#lights)" d="M0 0h460v840H0z"/>
+<path opacity=".37" filter="url(#brushed)" d="M0 0h460v840H0z"/>
+</svg>

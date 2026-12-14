@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1000" viewBox="0 0 1120 1000" role="img" aria-labelledby="heading info" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#142c47">
+  <title id="heading">Удомля. Четыре зоны размещения рекламы в лифтах</title>
+  <desc id="info">Каждая точка обозначает один дом. Попова — 14 домов, Космонавтов — 18, Курчатова — 17, Энтузиастов — 18. Всего 67 домов и 207 лифтов. Границы зон показаны условно. Метки домов 18 и 18/1 на улице Попова раздвинуты, поскольку их координаты совпадают.</desc>
+  <!-- Дома_по_зонам.csv, 67 строк с типом «лифт». Равнопромежуточная проекция на широте 57,87° с масштабом 0,49 ед./м. -->
+  <defs>
+    <pattern id="grid" width="122.5" height="122.5" x="10" y="10" patternUnits="userSpaceOnUse">
+      <path d="M61.25 0v122.5M0 61.25h122.5" stroke="#dfe8ef" stroke-width="1.25"/>
+      <path d="M61.25 56v10.5M56 61.25h10.5" stroke="#cad8e3" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="1000" fill="#f1f5f8"/>
+  <rect width="1120" height="1000" fill="url(#grid)"/>
+  <g stroke-width="2" stroke-linejoin="round">
+    <path d="M464 53 Q496 0 536 48 L587 164 Q595 194 593 230 L579 376 Q578 393 557 400 L491 426 Q464 434 449 407 L425 352 Q418 347 401 349 L334 355 Q310 357 312 339 Q309 326 327 312 L401 253 Q415 244 423 214 Z" fill="#d9e7fc" stroke="#8aafe8"/>
+    <path d="M598 235 Q606 178 727 170 L930 192 Q971 198 977 240 L963 320 Q958 357 914 476 Q891 513 869 454 L850 424 Q840 410 810 410 L619 405 Q589 405 587 358 Z" fill="#d1efea" stroke="#73c6bb"/>
+    <path d="M267 402 Q265 364 294 362 L407 355 Q432 351 435 384 L441 424 Q450 450 493 438 L591 405 Q603 406 622 412 L835 424 Q879 437 852 470 Q847 477 820 477 L724 470 Q683 466 621 513 L518 588 Q499 605 452 598 L251 574 Q200 570 217 527 Z" fill="#ffe2d4" stroke="#f69971"/>
+    <path d="M150 623 Q172 604 223 600 L393 597 Q490 621 533 593 L694 490 Q721 475 740 502 L800 614 Q812 650 782 670 L651 765 Q616 790 628 861 L640 940 Q646 980 596 974 L421 934 Q382 925 391 877 L401 771 Q405 738 369 727 L167 678 Q116 664 150 623 Z" fill="#e7dffa" stroke="#b398e3"/>
+  </g>
+  <g id="zone-1" aria-label="01 Попова">
+    <path d="M46 185 L333 185 L417 229" fill="none" stroke="#8aafe8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="45" y="118" width="57" height="52" rx="11" fill="#1755cc"/>
+    <text x="73.5" y="155" font-size="31" text-anchor="middle" fill="#fff">01</text>
+    <text x="115" y="159" font-size="41" textLength="152" lengthAdjust="spacingAndGlyphs">Попова</text>
+    <g fill="#1755cc" stroke="#fff" stroke-width="3.1">
+      <circle cx="442.2" cy="334.6" r="10"><title>ул. Весенняя, 1/2</title></circle>
+      <circle cx="438.5" cy="288.1" r="10"><title>ул. Весенняя, 3</title></circle>
+      <circle cx="334.4" cy="341.7" r="10"><title>ул. Луговая, 2а</title></circle>
+      <circle cx="497" cy="55" r="10"><title>ул. Новая, 10а корпус 3</title></circle>
+      <circle cx="570.7" cy="194.5" r="10"><title>ул. Попова, 17</title></circle>
+      <circle cx="498.6" cy="180.2" r="10" transform="translate(-12.5 0)"><title>ул. Попова, 18</title></circle>
+      <circle cx="498.6" cy="180.2" r="10" transform="translate(12.5 0)"><title>ул. Попова, 18/1</title></circle>
+      <circle cx="578.8" cy="253.9" r="10"><title>ул. Попова, 19</title></circle>
+      <circle cx="559.5" cy="237.7" r="10"><title>ул. Попова, 19/1</title></circle>
+      <circle cx="493.5" cy="213.5" r="10"><title>ул. Попова, 20</title></circle>
+      <circle cx="560.5" cy="311.1" r="10"><title>ул. Попова, 21</title></circle>
+      <circle cx="567" cy="358.6" r="10"><title>ул. Попова, 23</title></circle>
+      <circle cx="484" cy="326.2" r="10"><title>ул. Попова, 24</title></circle>
+      <circle cx="471.8" cy="401.6" r="10"><title>ул. Попова, 26</title></circle>
+    </g>
+  </g>
+  <g id="zone-2" aria-label="02 Космонавтов">
+    <path d="M1066 122 L712 122 L659 182" fill="none" stroke="#73c6bb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="720" y="56" width="57" height="52" rx="11" fill="#007a70"/>
+    <text x="748.5" y="93" font-size="31" text-anchor="middle" fill="#fff">02</text>
+    <text x="790" y="97" font-size="41" textLength="271" lengthAdjust="spacingAndGlyphs">Космонавтов</text>
+    <g fill="#007a70" stroke="#fff" stroke-width="3.1">
+      <circle cx="671" cy="272.7" r="10"><title>Автодорожный пер., 1 корпус 1</title></circle>
+      <circle cx="706.7" cy="275.9" r="10"><title>Автодорожный пер., 1 корпус 2</title></circle>
+      <circle cx="815.9" cy="335.5" r="10"><title>Автодорожный пер., 1 корпус 3</title></circle>
+      <circle cx="882.9" cy="339.6" r="10"><title>Автодорожный пер., 3а</title></circle>
+      <circle cx="889.8" cy="460.7" r="10"><title>ул. Автодорожная, 2/1</title></circle>
+      <circle cx="916.4" cy="394" r="10"><title>ул. Автодорожная, 5</title></circle>
+      <circle cx="928.9" cy="329.6" r="10"><title>ул. Автодорожная, 7</title></circle>
+      <circle cx="905.2" cy="260" r="10"><title>ул. Автодорожная, 7а</title></circle>
+      <circle cx="948.2" cy="265.2" r="10"><title>ул. Автодорожная, 9</title></circle>
+      <circle cx="612" cy="233.8" r="10"><title>ул. Александрова, 8</title></circle>
+      <circle cx="650.3" cy="262.4" r="10"><title>ул. Александрова, 9</title></circle>
+      <circle cx="603.5" cy="324" r="10"><title>ул. Александрова, 10</title></circle>
+      <circle cx="613.8" cy="392.2" r="10"><title>ул. Александрова, 12</title></circle>
+      <circle cx="927.6" cy="225.7" r="10"><title>ул. Космонавтов, 1</title></circle>
+      <circle cx="834.7" cy="213.9" r="10"><title>ул. Космонавтов, 5</title></circle>
+      <circle cx="773.9" cy="208.4" r="10"><title>ул. Космонавтов, 7</title></circle>
+      <circle cx="713.6" cy="204.7" r="10"><title>ул. Космонавтов, 9</title></circle>
+      <circle cx="689.2" cy="365.1" r="10"><title>ул. Мичурина, 1</title></circle>
+    </g>
+  </g>
+  <g id="zone-3" aria-label="03 Курчатова">
+    <path d="M46 321 L202 321 L266 385" fill="none" stroke="#f69971" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="45" y="254" width="57" height="52" rx="11" fill="#be471a"/>
+    <text x="73.5" y="291" font-size="31" text-anchor="middle" fill="#fff">03</text>
+    <text x="115" y="295" font-size="41" textLength="213" lengthAdjust="spacingAndGlyphs">Курчатова</text>
+    <g fill="#be471a" stroke="#fff" stroke-width="3.1">
+      <circle cx="837.5" cy="452.5" r="10"><title>пр-кт Курчатова, 6</title></circle>
+      <circle cx="740.4" cy="437.7" r="10"><title>пр-кт Курчатова, 8</title></circle>
+      <circle cx="392.5" cy="464.5" r="10"><title>пр-кт Курчатова, 11</title></circle>
+      <circle cx="332.5" cy="465.3" r="10"><title>пр-кт Курчатова, 13</title></circle>
+      <circle cx="603.9" cy="419.7" r="10"><title>пр-кт Курчатова, 14</title></circle>
+      <circle cx="417.6" cy="371.2" r="10"><title>пр-кт Курчатова, 22</title></circle>
+      <circle cx="299.5" cy="374.4" r="10"><title>пр-кт Курчатова, 26</title></circle>
+      <circle cx="456.9" cy="503.8" r="10"><title>пр-кт Энергетиков, 2</title></circle>
+      <circle cx="446.7" cy="466.6" r="10"><title>пр-кт Энергетиков, 2/1</title></circle>
+      <circle cx="533.5" cy="543.9" r="10"><title>пр-кт Энергетиков, 3</title></circle>
+      <circle cx="411.3" cy="568.1" r="10"><title>пр-кт Энергетиков, 4</title></circle>
+      <circle cx="370.5" cy="550.5" r="10"><title>пр-кт Энергетиков, 4а</title></circle>
+      <circle cx="449.4" cy="581.5" r="10"><title>пр-кт Энергетиков, 6</title></circle>
+      <circle cx="280.5" cy="492.7" r="10"><title>ул. Левитана, 1а</title></circle>
+      <circle cx="265.8" cy="526.2" r="10"><title>ул. Левитана, 3</title></circle>
+      <circle cx="288.2" cy="517.7" r="10"><title>ул. Левитана, 3а</title></circle>
+      <circle cx="246.1" cy="543.7" r="10"><title>ул. Левитана, 5</title></circle>
+    </g>
+  </g>
+  <g id="zone-4" aria-label="04 Энтузиастов">
+    <path d="M1066 847 L695 847 L627 799" fill="none" stroke="#b398e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="723" y="780" width="57" height="52" rx="11" fill="#7548bd"/>
+    <text x="751.5" y="817" font-size="31" text-anchor="middle" fill="#fff">04</text>
+    <text x="793" y="821" font-size="41" textLength="258" lengthAdjust="spacingAndGlyphs">Энтузиастов</text>
+    <g fill="#7548bd" stroke="#fff" stroke-width="3.1">
+      <circle cx="407.4" cy="616.7" r="10"><title>пр-кт Энергетиков, 8</title></circle>
+      <circle cx="445.3" cy="629.5" r="10"><title>пр-кт Энергетиков, 10</title></circle>
+      <circle cx="612.9" cy="946.4" r="10"><title>пр-кт Энергетиков, 11д</title></circle>
+      <circle cx="401" cy="663.7" r="10"><title>пр-кт Энергетиков, 12</title></circle>
+      <circle cx="440.5" cy="677.1" r="10"><title>пр-кт Энергетиков, 14</title></circle>
+      <circle cx="436.7" cy="808.8" r="10"><title>пр-кт Энергетиков, 18</title></circle>
+      <circle cx="432.2" cy="857" r="10"><title>пр-кт Энергетиков, 20</title></circle>
+      <circle cx="424.9" cy="896.6" r="10"><title>пр-кт Энергетиков, 22</title></circle>
+      <circle cx="708.2" cy="511.1" r="10"><title>ул. Венецианова, 1</title></circle>
+      <circle cx="735.4" cy="567.4" r="10"><title>ул. Венецианова, 3</title></circle>
+      <circle cx="762.2" cy="624" r="10"><title>ул. Венецианова, 5</title></circle>
+      <circle cx="647.6" cy="677.9" r="10"><title>ул. Энтузиастов, 6/1</title></circle>
+      <circle cx="632.1" cy="652" r="10"><title>ул. Энтузиастов, 6/2</title></circle>
+      <circle cx="663.9" cy="639.5" r="10"><title>ул. Энтузиастов, 6/3</title></circle>
+      <circle cx="517" cy="729.2" r="10"><title>ул. Энтузиастов, 12</title></circle>
+      <circle cx="240.4" cy="624.3" r="10"><title>ул. Энтузиастов, 24а</title></circle>
+      <circle cx="208.1" cy="631.4" r="10"><title>ул. Энтузиастов, 26</title></circle>
+      <circle cx="170" cy="645" r="10"><title>ул. Энтузиастов, 28</title></circle>
+    </g>
+  </g>
+  <g font-size="29">
+    <text x="54" y="916">250 м</text>
+    <path d="M57 926v14h122.5v-14" stroke="#142c47" stroke-width="4" fill="none"/>
+    <text x="1034" y="419" text-anchor="middle">С</text>
+    <path d="M1034 436l-19 60 19-13 19 13z"/>
+    <path d="M1034 436v47l19 13z" fill="#8195a9"/>
+  </g>
+</svg>

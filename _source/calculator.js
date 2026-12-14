@@ -1,0 +1,15 @@
+const [label, description, w, h] = formats[size];
+all('[data-size]').forEach(el => pressed(el, Number(el.dataset.size) === size));
+all('[data-months]').forEach(el => pressed(el, Number(el.dataset.months) === months));
+pressed(one('[data-all]'), chosen.length === 4);
+one('#module').style.cssText = 'width:'+25*w+'%;height:'+50*h+'%';
+one('#module').textContent = size < 5 ? 'A'+(size+1) : '';
+one('#formatName').textContent = 'A' + (size+1) + ' · ' + label;
+one('#formatText').textContent = description;
+one('#choice').textContent = choice;
+one('#monthly').textContent = amount(monthly);
+one('#qty').textContent = count;
+one('#unit').textContent = amount(rate);
+one('#geo').textContent = geo + '%';
+one('#lengthDiscount').textContent = term + '%';
+one('#total').textContent = amount(total);
