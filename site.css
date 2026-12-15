@@ -532,17 +532,32 @@ dialog p{margin-block:12px;font-size:.95rem}
 }
 
 /* Почему лифт */
-.why{padding-bottom:0}
-.why-head{display:grid;grid-template-columns:1.05fr 1fr;gap:6%;align-items:end;margin-bottom:46px}
-.why-head .eyebrow{grid-column:1/-1;margin-bottom:0}
-.why-head h2{margin-bottom:0}
-.why-head .lead{margin-bottom:6px}
-.why-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.why-grid li{background:#fff;border:1px solid #12263818;border-radius:22px;padding:30px 28px 28px;display:flex;flex-direction:column;gap:10px}
-.why-grid b{font-size:clamp(2.4rem,3.4vw,3.4rem);line-height:1;font-weight:680;letter-spacing:-.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.why{padding-bottom:0;display:grid;grid-template-columns:46.5% 50%;justify-content:space-between;align-items:stretch}
+.why-copy{min-width:0}
+.why-copy .eyebrow{justify-content:flex-start}
+.why-copy .lead{margin-bottom:30px}
+.why-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.why-grid li{background:#fff;border:1px solid #12263818;border-radius:22px;padding:24px 24px 22px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.why-grid b{font-size:clamp(2.1rem,2.8vw,3rem);line-height:1;font-weight:680;letter-spacing:-.06em;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
 .why-grid li:nth-child(2) b{color:var(--text)}
-.why-grid h3{font-size:1.16rem;margin-top:6px}
-.why-grid p{font-size:.97rem;line-height:1.5}
-.why-note{margin-top:20px}
-@media(max-width:1150px){.why-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:760px){.why-head{grid-template-columns:1fr;gap:18px}.why-grid{grid-template-columns:1fr}}
+.why-grid h3{font-size:1.1rem;margin-top:4px}
+.why-grid p{font-size:.95rem;line-height:1.48}
+.why-note{margin-top:18px}
+.why-video{position:relative;display:block;width:100%;min-height:520px;padding:0;overflow:hidden;border-radius:22px;background:#30241d;color:#fff;text-align:left;cursor:pointer;isolation:isolate}
+.why-video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 12%;transition:transform .7s cubic-bezier(.16,.76,.35,1)}
+.why-video:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#100d0ce6 0%,#100d0c80 16%,transparent 36%);pointer-events:none}
+.why-play{position:absolute;z-index:2;right:clamp(18px,2vw,32px);bottom:clamp(18px,2vw,32px);display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:#cb381d;color:#fff;transition:transform .25s}
+.why-play .ic{width:34px;height:34px;margin-left:4px}
+.why-caption{position:absolute;z-index:2;left:clamp(20px,2.2vw,36px);right:130px;bottom:clamp(22px,2.4vw,38px)}
+.why-caption b{display:block;font-size:clamp(1.3rem,1.75vw,1.8rem);font-weight:620;line-height:1.15;letter-spacing:-.035em}
+.why-caption small{display:block;margin-top:8px;font-size:.95rem;font-variant-numeric:tabular-nums}
+.why-video:hover img{transform:scale(1.025)}
+.why-video:hover .why-play{transform:scale(1.07)}
+.why-video:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media(max-width:1279px){
+  .why{grid-template-columns:1fr;gap:28px}
+  .why-video{min-height:0;aspect-ratio:1.2}
+}
+@media(max-width:760px){.why-video{aspect-ratio:.9}.why-play{width:68px;height:68px}.why-caption{right:100px}}
+@media(max-width:560px){.why-grid{grid-template-columns:1fr}}
+.why-caption em{white-space:nowrap;font-family:Cormorant,Georgia,serif;font-style:italic;font-weight:600;font-size:1.16em;color:var(--coral)}

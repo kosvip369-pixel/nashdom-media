@@ -211,7 +211,7 @@ def relative(html,path):
         address=prefix+page+('index.html' if args.offline else '')
         return 'href="'+(address or './')+sep+frag+'"'
     html=re.sub(r'href="/([^"]*)"',href,html)
-    return re.sub(r'(src|poster|href)="([\w.-]+\.(?:jpg|svg|webp|png|woff2|css|mp4|js))"',rf'\1="{prefix}\2"',html)
+    return re.sub(r'(src|poster|href)="([\w.-]+\.(?:jpg|svg|webp|png|woff2|css|mp4|js)(?:\?v=\d+)?)"',rf'\1="{prefix}\2"',html)
 def render(path,page):
     item=page['item']
     title,description=esc(page['title']),esc(page['description'])
@@ -254,7 +254,7 @@ def render(path,page):
 <link rel="preload" href="onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="onest-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="cormorantgaramond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=1215">
 <link rel="stylesheet" href="pages.css">
 <script type="application/ld+json">{structured(path,page,trail)}</script>
 <script defer src="site.js"></script>
