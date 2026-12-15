@@ -36,11 +36,11 @@ def dump(obj):
 
 assets = ['site.css','pages.css','onest-OFL.txt','cormorantgaramond-OFL.txt',
           'onest-latin.woff2','onest-cyrillic.woff2','cormorantgaramond-latin.woff2','cormorantgaramond-cyrillic.woff2',
-          'preview.jpg','promo-v7.mp4','promo-v7-poster.jpg','coverage.svg','steel.svg','favicon.svg',
-          'residents.webp','how-heroine.webp','hall.webp','udomlya-panorama.jpg','coffee.webp','flowers.webp','optics.webp']
+          'preview.jpg','promo-v8.mp4','promo-v8-poster.jpg','coverage.svg','steel.svg','favicon.svg',
+          'residents.webp','how-heroine-v8.webp','hall.webp','udomlya-panorama.jpg','coffee.webp','flowers.webp','optics.webp']
 # Pre-encoded responsive assets are kept alongside the originals for a dependency-free build.
 variants={'udomlya-panorama.jpg':[640,960,1920], 'flowers.webp':[480,800],'coffee.webp':[480,800],
-          'optics.webp':[480,800],'residents.webp':[480],'how-heroine.webp':[480],'hall.webp':[640]}
+          'optics.webp':[480,800],'residents.webp':[480],'how-heroine-v8.webp':[480],'hall.webp':[640]}
 for f,widths in variants.items():
     assets.extend([f'{Path(f).stem}-{w}.webp' for w in widths])
 def responsive(tag,path,match):
@@ -49,7 +49,7 @@ def responsive(tag,path,match):
     prefix='../'*path.count('/')
     choices=[f'{prefix}{Path(src).stem}-{w}.webp {w}w' for w in variants[src]]
     if src.endswith('.webp'):
-        full={'residents.webp':928,'how-heroine.webp':870,'hall.webp':1376}.get(src,1254)
+        full={'residents.webp':928,'how-heroine-v8.webp':870,'hall.webp':1376}.get(src,1254)
         choices.append(f'{prefix}{src} {full}w')
     sizes='(max-width: 760px) 90vw, (max-width: 1650px) 45vw, 740px'
     if 'class="cover"' in match:
@@ -132,7 +132,7 @@ how=titleblock('how','Размещение <em>рекламы</em>').replace('К
 add('razmeshchenie/','Как разместить рекламу в лифтах Удомли',
     'Что передать для макета и когда выйдет реклама. Порядок согласования, печати и проверки по фотографиям. Новые выпуски 1-го и 15-го числа.',
     how+block('service-notes')+block('faq').replace('<span id="nextDate"></span>','')
-    +band('Выберите <em>формат</em>','ceny/','Рассчитать стоимость'), 'how-heroine.webp',block('video'))
+    +band('Выберите <em>формат</em>','ceny/','Рассчитать стоимость'), 'how-heroine-v8.webp',block('video'))
 price=titleblock('price','Цены на рекламу <em>в лифтах</em>').replace('Форматы и цены','Удомля · Калькулятор')
 price=price.replace('<h3 id="quoteTitle">Ваш расчёт</h3>', '<h2 id="quoteTitle">Ваш расчёт</h2>')
 price=price.replace('<h3 id="formatName">A4 · одна ячейка</h3>', '<h2 id="formatName">A4 · одна ячейка</h2>')
